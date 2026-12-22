@@ -1,0 +1,8 @@
+firmware,actual,nominal_pct,predicted,serial_or_OLED_pct,notes
+v1 / .02,Blackcurrant,9,Blackcurrant,10.649,Outside range
+v1 / .02,Orange,50,Orange,24.493,"Approximate truth; low intensity, outside range"
+v1 / .02,Cranberry,8,Blackcurrant,0.59,Outside range
+v1 / .02,Water,0,Apple,5.227,False positive
+v1 / .05,Water,0,Rejected,,Blank / weak signal
+v1 / .05,Orange,6,Orange,9.1,Approximate truth; rounded OLED estimate
+v1 / .05,Blackcurrant,9,Blackcurrant,11.706,Outside range; suppressed on OLED

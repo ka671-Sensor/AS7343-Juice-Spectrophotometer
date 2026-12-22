@@ -1,0 +1,6 @@
+sample_id,n_raw,n_unique,max_abs_mean_AU,rms_mean_AU,rms_difference_from_start_AU,boundary_note
+water_start_1,25,25,0.011544,0.007285129328524878,0.0,Explicit complete block
+water_start_unassigned,42,42,0.007788095238095238,0.00540218623801177,0.004843666631373185,Unassigned / pooled; not independent insertion
+Blank_again,25,25,0.004608,0.002383014337626472,0.005481366415208691,Labelled group; copy boundary uncertain
+Blank_2,25,25,0.017584,0.011397474496084163,0.00892334207445718,Labelled group; copy boundary uncertain
+Blank_3,26,25,0.023456,0.018423065060467606,0.012168910039751119,Labelled group; copy boundary uncertain

@@ -1,0 +1,11 @@
+HISTORICAL 0.02 AU MODEL INTEGRATION NOTES
+For historical model replay only. Use firmware/JuiceSpectrophotometer/ for the deployed 0.05 AU configuration.
+Copy JuicePrediction.h into the existing sketch folder. Add after includes:
+#include "JuicePrediction.h"
+JuiceML::Accumulator ml;
+const bool USE_EXPLORATORY_RIDGE = false;
+Before your existing 25-reading sample loop: ml.reset();
+Within loop after calculating all 11 absorbances: ml.add(readings, absorbance);
+These must be float arrays of length 11 in original channel order (405,425,450,475,515,550,555,600,640,690,745). If raw is integer array, copy into float array. Use NAN for invalid absorbance. Do not predict incomplete blocks.
+After existing END SAMPLE and count messages: showResult(ml.finish(USE_EXPLORATORY_RIDGE));
+Copy showResult() from reconstructed .ino and adapt oledOK to your existing OLED initialization flag. Prevent old live OLED loop overwriting result. Retain existing calibration, gain and integration timing, channel mapping and wiring. Default v1; change switch to true for exploratory ridge. Full sketch is reconstructed, not hardware verified.

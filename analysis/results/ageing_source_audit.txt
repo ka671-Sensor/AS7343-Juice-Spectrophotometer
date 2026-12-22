@@ -1,0 +1,1 @@
+PASS: all 495 ordered complete spectra match PDF raw counts and printed absorbances exactly (11 channels each). One 11-value group starts with the truncated label 05nm rather than 405nm and is conservatively excluded. Sample headings anchor assignments; copy/footer boundaries remain uncertain.

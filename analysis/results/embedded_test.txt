@@ -1,0 +1,1 @@
+Portable C++ inference: 30 actual 25-scan blocks x 2 model modes = 60 matching classification/rejection decisions; max absolute concentration difference 0.00000249 percentage points vs Python. Full Arduino sketch and hardware not compiled or tested here.

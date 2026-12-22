@@ -1,0 +1,13 @@
+﻿component,quantity,identifier_or_source,final_direct_GBP,recorded_project_GBP,cost_basis
+Arduino Nano 33 BLE Sense Rev2,1,ABX00069; Sensor CDT,0.00,0.00,supplied; replacement cost excluded
+AS7343 breakout,1,PIM707; Pimoroni,18.90,18.90,purchased incl VAT
+AS7341 breakout (unused),1,Pimoroni,0.00,15.60,unused; purchased incl VAT
+Original OLED (failed),1,Pimoroni; purchased,0.00,18.60,failed; purchased incl VAT
+"Replacement OLED, 128 × 64",1,Previously owned; SSD1306-compatible,0.00,0.00,reused; exact model unrecorded
+White LED + 220 Ω resistor,1 each,Sensor CDT; LED model unrecorded,0.00,0.00,supplied; LED part unknown
+"Breadboard, jumpers and headers",1 set,Sensor CDT; 1 set,0.00,0.00,supplied
+Opaque black PLA (incl. supports),8 final parts + recorded prototypes,Makerspace; £0.02/g,5.85,9.01,estimated sliced filament incl support; £0.02/g; one prototype cover unrecorded
+Fixings and USB data cable,1 set,Sensor CDT; 1 set,0.00,0.00,supplied
+10 mm nominal path cuvettes; samples,as required,Sensor CDT; as required,0.00,0.00,supplied; testing consumables
+Delivery,1,Pimoroni,0.00,3.90,delivery
+TOTAL,,,24.75,66.01,recorded estimated expenditure; £75 budget; £8.99 remaining before unrecorded print

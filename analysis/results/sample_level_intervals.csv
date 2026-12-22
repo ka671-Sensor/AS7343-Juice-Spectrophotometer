@@ -1,0 +1,3 @@
+experiment,correct,n,success,wilson95_lower,wilson95_upper
+Higher unknown sample success (v1),4,5,0.8,0.375534627029995,0.9637758917743693
+Lower unknown sample success (v1),2,5,0.4,0.11762077314099711,0.7692757205908813

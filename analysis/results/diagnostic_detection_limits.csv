@@ -1,0 +1,11 @@
+phase,n_water_blocks,sd_A450_AU,juice,slope_AU_per_pp,illustrative_3sigma_pp,illustrative_10sigma_pp,note
+Final,3,0.007590638845843255,Apple,0.0201008,1.1328860810281067,3.7762869367603553,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Final,3,0.007590638845843255,Blackcurrant,0.06482896,0.3512614815590095,1.1708716051966983,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Final,3,0.007590638845843255,Cranberry,0.0252093866666666,0.903311010245251,3.011036700817503,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Final,3,0.007590638845843255,Orange,0.0828222399999999,0.27494929547341146,0.916497651578038,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Final,3,0.007590638845843255,Pineapple,0.1148231466666666,0.19832165550763906,0.6610721850254634,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Initial,3,0.040559982708740575,Apple,0.0201008,6.053487827659682,20.178292758865606,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Initial,3,0.040559982708740575,Blackcurrant,0.06482896,1.8769381481088345,6.256460493696115,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Initial,3,0.040559982708740575,Cranberry,0.0252093866666666,4.826771461564927,16.08923820521642,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Initial,3,0.040559982708740575,Orange,0.0828222399999999,1.4691699732610695,4.897233244203565,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"
+Initial,3,0.040559982708740575,Pineapple,0.1148231466666666,1.0597161953718315,3.532387317906105,"Diagnostic only: few technical blank blocks, nonzero intercepts and nonlinearity; not validated LOD/LOQ"

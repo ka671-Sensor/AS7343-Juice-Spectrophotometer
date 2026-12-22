@@ -1,0 +1,22 @@
+file,STL_extent_x_mm,STL_extent_y_mm,STL_extent_z_mm,watertight_mesh
+archive/Box body(1).stl,50.0,62.5,80.0,True
+archive/Box body.stl,50.0,62.5,80.0,True
+archive/Box_body_V6.stl,50.0,92.5,80.0,True
+archive/Box_body_taller.stl,50.0,77.5,80.0,True
+archive/Cuvette House .stl,30.0,41.0,25.4,True
+archive/Cuvette_Holder_AS7343_test.stl,30.0,41.0,25.4,True
+archive/OLED_fit_test.stl,38.0,36.0,2.7,True
+archive/cuvette_qwiic_revision.stl,30.0,41.0,25.4,True
+archive/display_panel(1).stl,76.8,50.0,18.854,True
+optical/Box body(1).stl,50.0,62.5,80.0,True
+optical/Box_body_V8.stl,50.0,80.0,78.5,True
+optical/Cuvette House .stl,30.0,41.0,25.4,True
+optical/Cuvette_Holder_V5.stl,30.0,56.0,25.4,True
+outer/Display_panel_replacement_OLED.stl,76.8,50.0,18.854,True
+outer/body.stl,142.0,112.0,84.5,True
+outer/chamber_lid.stl,64.8,112.0,3.0,True
+outer/cuvette_cap.stl,43.3,43.3,28.0,True
+outer/cuvette_insert.stl,38.0,38.0,5.2,True
+outer/display_panel.stl,76.8,50.0,18.854,True
+outer/electronics_lid.stl,76.8,61.8,3.0,True
+outer/oled_test.stl,38.0,30.0,2.7,True

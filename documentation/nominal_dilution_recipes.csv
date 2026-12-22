@@ -1,0 +1,31 @@
+set,sample,nominal_label_pct,carton_fruit_content_pct_reported,total_uL_assumed,stock_uL_if_label_is_stock_fraction,water_uL_if_stock_fraction,stock_uL_if_label_is_fruit_content,water_uL_if_fruit_content,actual_stock_uL,actual_water_uL,actual_label_basis,evidence_or_note
+Training,Apple,2.5,100,3000,75.0,2925.0,75.0,2925.0,,,,Calculated alternatives only; not a historical log
+Training,Apple,5,100,3000,150,2850,150.0,2850.0,,,,Calculated alternatives only; not a historical log
+Training,Apple,7.5,100,3000,225.0,2775.0,225.0,2775.0,,,,Calculated alternatives only; not a historical log
+Training,Apple,10,100,3000,300,2700,300.0,2700.0,,,,Calculated alternatives only; not a historical log
+Training,Orange,2.5,100,3000,75.0,2925.0,75.0,2925.0,,,,Calculated alternatives only; not a historical log
+Training,Orange,5,100,3000,150,2850,150.0,2850.0,,,,Calculated alternatives only; not a historical log
+Training,Orange,7.5,100,3000,225.0,2775.0,225.0,2775.0,,,,Calculated alternatives only; not a historical log
+Training,Orange,10,100,3000,300,2700,300.0,2700.0,,,,Calculated alternatives only; not a historical log
+Training,Pineapple,2.5,100,3000,75.0,2925.0,75.0,2925.0,,,,Calculated alternatives only; not a historical log
+Training,Pineapple,5,100,3000,150,2850,150.0,2850.0,,,,Calculated alternatives only; not a historical log
+Training,Pineapple,7.5,100,3000,225.0,2775.0,225.0,2775.0,,,,Calculated alternatives only; not a historical log
+Training,Pineapple,10,100,3000,300,2700,300.0,2700.0,,,,Calculated alternatives only; not a historical log
+Training,Cranberry,2.5,27,3000,75.0,2925.0,277.78,2722.22,,,,Calculated alternatives only; not a historical log
+Training,Cranberry,5,27,3000,150,2850,555.56,2444.44,,,,Calculated alternatives only; not a historical log
+Training,Cranberry,7.5,27,3000,225.0,2775.0,833.33,2166.67,,,,Calculated alternatives only; not a historical log
+Training,Cranberry,10,27,3000,300,2700,1111.11,1888.89,,,,Calculated alternatives only; not a historical log
+Training,Blackcurrant,2.5,12,3000,75.0,2925.0,625.0,2375.0,,,,Calculated alternatives only; not a historical log
+Training,Blackcurrant,5,12,3000,150,2850,1250.0,1750.0,,,,Calculated alternatives only; not a historical log
+Training,Blackcurrant,7.5,12,3000,225.0,2775.0,1875.0,1125.0,,,,Calculated alternatives only; not a historical log
+Training,Blackcurrant,10,12,3000,300,2700,2500.0,500.0,,,,Calculated alternatives only; not a historical log
+Lower unknown,Apple,4,100,3000,120,2880,120.0,2880.0,,,,Calculated alternatives only; not a historical log
+Lower unknown,Cranberry,8,27,3000,240,2760,888.89,2111.11,,,,Calculated alternatives only; not a historical log
+Lower unknown,Orange,6,100,3000,180,2820,180.0,2820.0,,,,Calculated alternatives only; not a historical log
+Lower unknown,Pineapple,3,100,3000,90,2910,90.0,2910.0,,,,Calculated alternatives only; not a historical log
+Lower unknown,Blackcurrant,9,12,3000,270,2730,2250.0,750.0,,,,Calculated alternatives only; not a historical log
+Higher unknown,Blackcurrant,12,12,3000,360,2640,3000.0,0.0,,,,Calculated alternatives only; not a historical log
+Higher unknown,Apple,100,100,3000,3000,0,3000.0,0.0,,,,Calculated alternatives only; not a historical log
+Higher unknown,Pineapple,60,100,3000,1800,1200,1800.0,1200.0,,,,Calculated alternatives only; not a historical log
+Higher unknown,Apple,70,100,3000,2100,900,2100.0,900.0,,,,Calculated alternatives only; not a historical log
+Higher unknown,Orange,50,100,3000,1500,1500,1500.0,1500.0,,,,Calculated alternatives only; not a historical log

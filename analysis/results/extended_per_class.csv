@@ -1,0 +1,91 @@
+model,dataset,juice,n,correct,rejected,correct_before_guard
+KNN shape | guard 0.02,CV,Apple,12,4,3,6
+KNN shape | guard 0.02,CV,Blackcurrant,12,9,0,9
+KNN shape | guard 0.02,CV,Cranberry,12,10,0,10
+KNN shape | guard 0.02,CV,Orange,12,11,0,11
+KNN shape | guard 0.02,CV,Pineapple,12,9,0,9
+KNN shape | guard 0.05,CV,Apple,12,0,8,6
+KNN shape | guard 0.05,CV,Blackcurrant,12,9,0,9
+KNN shape | guard 0.05,CV,Cranberry,12,10,0,10
+KNN shape | guard 0.05,CV,Orange,12,11,0,11
+KNN shape | guard 0.05,CV,Pineapple,12,9,0,9
+KNN shape | guard 0.05 | margin 0.15,CV,Apple,12,0,9,6
+KNN shape | guard 0.05 | margin 0.15,CV,Blackcurrant,12,9,0,9
+KNN shape | guard 0.05 | margin 0.15,CV,Cranberry,12,8,3,10
+KNN shape | guard 0.05 | margin 0.15,CV,Orange,12,11,0,11
+KNN shape | guard 0.05 | margin 0.15,CV,Pineapple,12,7,3,9
+Centred SVM | guard 0.05,CV,Apple,12,3,8,11
+Centred SVM | guard 0.05,CV,Blackcurrant,12,9,0,9
+Centred SVM | guard 0.05,CV,Cranberry,12,6,0,6
+Centred SVM | guard 0.05,CV,Orange,12,9,0,9
+Centred SVM | guard 0.05,CV,Pineapple,12,6,0,6
+Contrast + magnitude logistic | guard 0.05,CV,Apple,12,2,8,5
+Contrast + magnitude logistic | guard 0.05,CV,Blackcurrant,12,9,0,9
+Contrast + magnitude logistic | guard 0.05,CV,Cranberry,12,10,0,10
+Contrast + magnitude logistic | guard 0.05,CV,Orange,12,9,0,9
+Contrast + magnitude logistic | guard 0.05,CV,Pineapple,12,2,0,2
+Hierarchical logistic | guard 0.05,CV,Apple,12,1,8,4
+Hierarchical logistic | guard 0.05,CV,Blackcurrant,12,9,0,9
+Hierarchical logistic | guard 0.05,CV,Cranberry,12,9,0,9
+Hierarchical logistic | guard 0.05,CV,Orange,12,9,0,9
+Hierarchical logistic | guard 0.05,CV,Pineapple,12,7,0,7
+KNN shape | guard 0.02,Higher diagnostic,Apple,6,6,0,6
+KNN shape | guard 0.02,Higher diagnostic,Blackcurrant,3,3,0,3
+KNN shape | guard 0.02,Higher diagnostic,Cranberry,0,0,0,0
+KNN shape | guard 0.02,Higher diagnostic,Orange,3,0,3,0
+KNN shape | guard 0.02,Higher diagnostic,Pineapple,3,3,0,3
+KNN shape | guard 0.02,Lower diagnostic,Apple,3,0,1,1
+KNN shape | guard 0.02,Lower diagnostic,Blackcurrant,3,3,0,3
+KNN shape | guard 0.02,Lower diagnostic,Cranberry,3,1,0,1
+KNN shape | guard 0.02,Lower diagnostic,Orange,3,3,0,3
+KNN shape | guard 0.02,Lower diagnostic,Pineapple,3,0,0,0
+KNN shape | guard 0.05,Higher diagnostic,Apple,6,6,0,6
+KNN shape | guard 0.05,Higher diagnostic,Blackcurrant,3,3,0,3
+KNN shape | guard 0.05,Higher diagnostic,Cranberry,0,0,0,0
+KNN shape | guard 0.05,Higher diagnostic,Orange,3,0,3,0
+KNN shape | guard 0.05,Higher diagnostic,Pineapple,3,3,0,3
+KNN shape | guard 0.05,Lower diagnostic,Apple,3,0,3,1
+KNN shape | guard 0.05,Lower diagnostic,Blackcurrant,3,3,0,3
+KNN shape | guard 0.05,Lower diagnostic,Cranberry,3,1,0,1
+KNN shape | guard 0.05,Lower diagnostic,Orange,3,3,0,3
+KNN shape | guard 0.05,Lower diagnostic,Pineapple,3,0,0,0
+KNN shape | guard 0.05 | margin 0.15,Higher diagnostic,Apple,6,6,0,6
+KNN shape | guard 0.05 | margin 0.15,Higher diagnostic,Blackcurrant,3,3,0,3
+KNN shape | guard 0.05 | margin 0.15,Higher diagnostic,Cranberry,0,0,0,0
+KNN shape | guard 0.05 | margin 0.15,Higher diagnostic,Orange,3,0,3,0
+KNN shape | guard 0.05 | margin 0.15,Higher diagnostic,Pineapple,3,3,0,3
+KNN shape | guard 0.05 | margin 0.15,Lower diagnostic,Apple,3,0,3,1
+KNN shape | guard 0.05 | margin 0.15,Lower diagnostic,Blackcurrant,3,3,0,3
+KNN shape | guard 0.05 | margin 0.15,Lower diagnostic,Cranberry,3,1,0,1
+KNN shape | guard 0.05 | margin 0.15,Lower diagnostic,Orange,3,2,1,3
+KNN shape | guard 0.05 | margin 0.15,Lower diagnostic,Pineapple,3,0,1,0
+Centred SVM | guard 0.05,Higher diagnostic,Apple,6,0,0,0
+Centred SVM | guard 0.05,Higher diagnostic,Blackcurrant,3,3,0,3
+Centred SVM | guard 0.05,Higher diagnostic,Cranberry,0,0,0,0
+Centred SVM | guard 0.05,Higher diagnostic,Orange,3,0,3,0
+Centred SVM | guard 0.05,Higher diagnostic,Pineapple,3,3,0,3
+Centred SVM | guard 0.05,Lower diagnostic,Apple,3,0,3,3
+Centred SVM | guard 0.05,Lower diagnostic,Blackcurrant,3,3,0,3
+Centred SVM | guard 0.05,Lower diagnostic,Cranberry,3,3,0,3
+Centred SVM | guard 0.05,Lower diagnostic,Orange,3,3,0,3
+Centred SVM | guard 0.05,Lower diagnostic,Pineapple,3,0,0,0
+Contrast + magnitude logistic | guard 0.05,Higher diagnostic,Apple,6,0,0,0
+Contrast + magnitude logistic | guard 0.05,Higher diagnostic,Blackcurrant,3,3,0,3
+Contrast + magnitude logistic | guard 0.05,Higher diagnostic,Cranberry,0,0,0,0
+Contrast + magnitude logistic | guard 0.05,Higher diagnostic,Orange,3,0,3,0
+Contrast + magnitude logistic | guard 0.05,Higher diagnostic,Pineapple,3,3,0,3
+Contrast + magnitude logistic | guard 0.05,Lower diagnostic,Apple,3,0,3,3
+Contrast + magnitude logistic | guard 0.05,Lower diagnostic,Blackcurrant,3,3,0,3
+Contrast + magnitude logistic | guard 0.05,Lower diagnostic,Cranberry,3,3,0,3
+Contrast + magnitude logistic | guard 0.05,Lower diagnostic,Orange,3,1,0,1
+Contrast + magnitude logistic | guard 0.05,Lower diagnostic,Pineapple,3,1,0,1
+Hierarchical logistic | guard 0.05,Higher diagnostic,Apple,6,0,0,0
+Hierarchical logistic | guard 0.05,Higher diagnostic,Blackcurrant,3,3,0,3
+Hierarchical logistic | guard 0.05,Higher diagnostic,Cranberry,0,0,0,0
+Hierarchical logistic | guard 0.05,Higher diagnostic,Orange,3,0,3,0
+Hierarchical logistic | guard 0.05,Higher diagnostic,Pineapple,3,3,0,3
+Hierarchical logistic | guard 0.05,Lower diagnostic,Apple,3,0,3,3
+Hierarchical logistic | guard 0.05,Lower diagnostic,Blackcurrant,3,3,0,3
+Hierarchical logistic | guard 0.05,Lower diagnostic,Cranberry,3,3,0,3
+Hierarchical logistic | guard 0.05,Lower diagnostic,Orange,3,2,0,2
+Hierarchical logistic | guard 0.05,Lower diagnostic,Pineapple,3,1,0,1

@@ -1,0 +1,23 @@
+Juice spectra raw / unique: 352 351
+Recorded known / accepted correct / in-range: 12 11 8
+In-range logged MAE / RMSE / bias: 0.939125 1.6599338465734108 -0.456875
+Blank drift scale: 0.012168910039751119
+       sample_id  n_unique  fresh_A450  aged_A450  rms_shift_AU  fresh_between_block_rms_sd_AU offline_prediction  offline_estimate_pct              logged_prediction  logged_estimate_pct
+       Apple_2.5        18    0.007213   0.008806      0.005578                       0.013901           Rejected                   NaN                            NaN                  NaN
+         Apple_5        23    0.036400   0.025113      0.012016                       0.015329           Rejected                   NaN rejected - Blank / weak signal                  NaN
+        Apple_10        25    0.176485   0.045188      0.141502                       0.080133              Apple              5.625508                          Apple                5.625
+Blackcurrant_2.5        19    0.264064   0.232621      0.041540                       0.012455          Cranberry              8.649519                            NaN                  NaN
+  Blackcurrant_5        21    0.463620   0.435114      0.030325                       0.006187       Blackcurrant              5.084431                   Blackcurrant                5.171
+ Blackcurrant_10        21    0.776532   0.655529      0.139646                       0.138294       Blackcurrant              8.391918                            NaN                  NaN
+   Cranberry_2.5        24    0.089344   0.059225      0.030660                       0.018522          Cranberry              1.980464                      Cranberry                1.985
+     Cranberry_5        25    0.121135   0.144476      0.022702                       0.004476          Cranberry              5.259337                      Cranberry                5.260
+    Cranberry_10        25    0.274473   0.262884      0.010275                       0.044844          Cranberry              9.813474                      Cranberry                9.814
+      Orange_2.5        25    0.097841   0.078200      0.018137                       0.015241             Orange              1.988970                         Orange                1.989
+        Orange_5        25    0.359900   0.280992      0.072939                       0.004055             Orange              4.399843                         Orange                4.400
+       Orange_10        25    0.717623   0.716488      0.006576                       0.014148             Orange              9.577195                         Orange                9.577
+   Pineapple_2.5        25    0.064177   0.101760      0.037261                       0.003380          Pineapple              3.993788                      Pineapple                3.994
+     Pineapple_5        25    0.246836   0.239652      0.005496                       0.005337          Pineapple              5.004435                      Pineapple                5.004
+    Pineapple_10        25    0.991288   0.966700      0.012435                       0.069193          Pineapple             10.333164                      Pineapple               10.333
+PCA original variance: [0.97403777 0.02527111]
+sensitivity maximum shift range: 0.0052099105992838585
+sensitivity prediction changes: {'Orange_2.5': 2}

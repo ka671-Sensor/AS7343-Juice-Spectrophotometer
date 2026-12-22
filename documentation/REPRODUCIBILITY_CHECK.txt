@@ -1,0 +1,12 @@
+16 December 2026 — independent local rerun
+Original manifest checks passed before modification.
+Python 3.13.5; NumPy 2.3.5; pandas 2.2.3; scikit-learn 1.8.0; Matplotlib 3.10.8.
+analysis.py, dye_analysis.py and extended_analysis.py ran successfully in a separate copy.
+Nine headline CSVs matched numerically (rtol 1e-9, atol 1e-10): test_summary, classifier_comparison, regression_comparison, dye_comparison_summary, extended_classifier_summary, guard_threshold_sweep, all_water_block_means, reference_agreement_summary, calibration_fit.
+Portable C++ water replay: exit 0; statuses 2, 2, 2 (2=LOW_SIGNAL). Full Arduino sketch and physical device not retested.
+No fresh experiment, full Arduino compilation, receipt check or physical CAD inspection was performed.
+
+18 December 2026: stored-sample source audit passed for all 495 explicitly complete ordered spectra, and ageing_analysis.py plus Ageing_analysis.ipynb executed successfully. The consolidated ST1_reproduce_all.ipynb driver did not complete within the execution window; historical outputs are restored from the earlier verified archive. No new Arduino compilation or physical tests were undertaken. The source PDF contains an incomplete 05nm label and ambiguous footer boundaries, retained as limitations. No missing physical prediction has been inferred as an observed result.
+
+22 December 2026 — clean repository verification
+All four individual analysis scripts and the companion plotting/uncertainty script ran to completion in a disposable copy, using Python packages NumPy 2.3.5, pandas 2.2.3, Matplotlib 3.10.8, scikit-learn 1.8.0 and Pillow 13.0.0. Thirteen tables matched the archived numerical results (rtol 1e-9, atol 1e-10): test_summary, classifier_comparison, regression_comparison, dye_comparison_summary, extended_classifier_summary, guard_threshold_sweep, all_water_block_means, reference_agreement_summary, calibration_fit, ageing_sample_summary, ageing_sensitivity, diagnostic_detection_limits and uncertainty_examples. The drawing generator also regenerated eight sheets and an eight-page PDF. The original archived numeric data, results, firmware and CAD design files are preserved without modification. No fresh hardware experiment or Arduino compilation was conducted. The original source PDF/XML records remain in the local research archive; the source audit requires authorised access to those files.

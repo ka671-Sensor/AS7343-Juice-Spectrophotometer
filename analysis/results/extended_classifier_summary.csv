@@ -1,0 +1,19 @@
+model,dataset,n_blocks,correct,accepted,success,accepted_accuracy,macro_f1,correct_before_guard,correct_samples,n_samples
+KNN shape | guard 0.02,CV,60,43,57,0.7166666666666667,0.7543859649122807,0.7218585858585859,45,,
+KNN shape | guard 0.05,CV,60,39,52,0.65,0.75,0.6403030303030303,45,,
+KNN shape | guard 0.05 | margin 0.15,CV,60,35,45,0.5833333333333334,0.7777777777777778,0.6078392621870883,45,,
+Centred SVM | guard 0.05,CV,60,33,52,0.55,0.6346153846153846,0.5906015037593985,41,,
+Contrast + magnitude logistic | guard 0.05,CV,60,32,52,0.5333333333333333,0.6153846153846154,0.5403030303030303,35,,
+Hierarchical logistic | guard 0.05,CV,60,35,52,0.5833333333333334,0.6730769230769231,0.5875411255411256,38,,
+KNN shape | guard 0.02,Higher diagnostic,15,12,12,0.8,1.0,0.6,12,4.0,5.0
+KNN shape | guard 0.02,Lower diagnostic,15,7,14,0.4666666666666667,0.5,0.45,8,2.0,5.0
+KNN shape | guard 0.05,Higher diagnostic,15,12,12,0.8,1.0,0.6,12,4.0,5.0
+KNN shape | guard 0.05,Lower diagnostic,15,7,12,0.4666666666666667,0.5833333333333334,0.45,8,2.0,5.0
+KNN shape | guard 0.05 | margin 0.15,Higher diagnostic,15,12,12,0.8,1.0,0.6,12,4.0,5.0
+KNN shape | guard 0.05 | margin 0.15,Lower diagnostic,15,6,10,0.4,0.6,0.41,8,2.0,5.0
+Centred SVM | guard 0.05,Higher diagnostic,15,6,12,0.4,0.5,0.4,6,2.0,5.0
+Centred SVM | guard 0.05,Lower diagnostic,15,9,12,0.6,0.75,0.6,12,3.0,5.0
+Contrast + magnitude logistic | guard 0.05,Higher diagnostic,15,6,12,0.4,0.5,0.4,6,2.0,5.0
+Contrast + magnitude logistic | guard 0.05,Lower diagnostic,15,8,12,0.5333333333333333,0.6666666666666666,0.5666666666666667,11,2.0,5.0
+Hierarchical logistic | guard 0.05,Higher diagnostic,15,6,12,0.4,0.5,0.4,6,2.0,5.0
+Hierarchical logistic | guard 0.05,Lower diagnostic,15,9,12,0.6,0.75,0.6399999999999999,12,3.0,5.0

@@ -1,0 +1,481 @@
+model,block,target,actual,predicted,rejected
+KNN shape k=1 (v1),20,2.5,Cranberry,Cranberry,False
+KNN shape k=1 (v1),21,2.5,Cranberry,Pineapple,False
+KNN shape k=1 (v1),22,2.5,Cranberry,Cranberry,False
+KNN shape k=1 (v1),38,2.5,Pineapple,Pineapple,False
+KNN shape k=1 (v1),39,2.5,Pineapple,Apple,False
+KNN shape k=1 (v1),40,2.5,Pineapple,Apple,False
+KNN shape k=1 (v1),59,2.5,Orange,Orange,False
+KNN shape k=1 (v1),60,2.5,Orange,Orange,False
+KNN shape k=1 (v1),61,2.5,Orange,Pineapple,False
+KNN shape k=1 (v1),78,2.5,Blackcurrant,Cranberry,False
+KNN shape k=1 (v1),79,2.5,Blackcurrant,Cranberry,False
+KNN shape k=1 (v1),80,2.5,Blackcurrant,Cranberry,False
+KNN shape k=1 (v1),96,2.5,Apple,Apple,True
+KNN shape k=1 (v1),97,2.5,Apple,Apple,True
+KNN shape k=1 (v1),98,2.5,Apple,Orange,True
+KNN shape k=3,20,2.5,Cranberry,Cranberry,False
+KNN shape k=3,21,2.5,Cranberry,Pineapple,False
+KNN shape k=3,22,2.5,Cranberry,Cranberry,False
+KNN shape k=3,38,2.5,Pineapple,Pineapple,False
+KNN shape k=3,39,2.5,Pineapple,Pineapple,False
+KNN shape k=3,40,2.5,Pineapple,Pineapple,False
+KNN shape k=3,59,2.5,Orange,Orange,False
+KNN shape k=3,60,2.5,Orange,Orange,False
+KNN shape k=3,61,2.5,Orange,Pineapple,False
+KNN shape k=3,78,2.5,Blackcurrant,Cranberry,False
+KNN shape k=3,79,2.5,Blackcurrant,Cranberry,False
+KNN shape k=3,80,2.5,Blackcurrant,Cranberry,False
+KNN shape k=3,96,2.5,Apple,Apple,True
+KNN shape k=3,97,2.5,Apple,Pineapple,True
+KNN shape k=3,98,2.5,Apple,Orange,True
+Raw linear SVM,20,2.5,Cranberry,Apple,False
+Raw linear SVM,21,2.5,Cranberry,Apple,False
+Raw linear SVM,22,2.5,Cranberry,Apple,False
+Raw linear SVM,38,2.5,Pineapple,Apple,False
+Raw linear SVM,39,2.5,Pineapple,Apple,False
+Raw linear SVM,40,2.5,Pineapple,Apple,False
+Raw linear SVM,59,2.5,Orange,Apple,False
+Raw linear SVM,60,2.5,Orange,Apple,False
+Raw linear SVM,61,2.5,Orange,Apple,False
+Raw linear SVM,78,2.5,Blackcurrant,Cranberry,False
+Raw linear SVM,79,2.5,Blackcurrant,Cranberry,False
+Raw linear SVM,80,2.5,Blackcurrant,Cranberry,False
+Raw linear SVM,96,2.5,Apple,Apple,True
+Raw linear SVM,97,2.5,Apple,Apple,True
+Raw linear SVM,98,2.5,Apple,Apple,True
+Centred linear SVM,20,2.5,Cranberry,Apple,False
+Centred linear SVM,21,2.5,Cranberry,Apple,False
+Centred linear SVM,22,2.5,Cranberry,Apple,False
+Centred linear SVM,38,2.5,Pineapple,Apple,False
+Centred linear SVM,39,2.5,Pineapple,Apple,False
+Centred linear SVM,40,2.5,Pineapple,Apple,False
+Centred linear SVM,59,2.5,Orange,Apple,False
+Centred linear SVM,60,2.5,Orange,Apple,False
+Centred linear SVM,61,2.5,Orange,Apple,False
+Centred linear SVM,78,2.5,Blackcurrant,Cranberry,False
+Centred linear SVM,79,2.5,Blackcurrant,Cranberry,False
+Centred linear SVM,80,2.5,Blackcurrant,Cranberry,False
+Centred linear SVM,96,2.5,Apple,Apple,True
+Centred linear SVM,97,2.5,Apple,Apple,True
+Centred linear SVM,98,2.5,Apple,Apple,True
+Centred RBF SVM,20,2.5,Cranberry,Apple,False
+Centred RBF SVM,21,2.5,Cranberry,Apple,False
+Centred RBF SVM,22,2.5,Cranberry,Apple,False
+Centred RBF SVM,38,2.5,Pineapple,Apple,False
+Centred RBF SVM,39,2.5,Pineapple,Apple,False
+Centred RBF SVM,40,2.5,Pineapple,Apple,False
+Centred RBF SVM,59,2.5,Orange,Apple,False
+Centred RBF SVM,60,2.5,Orange,Apple,False
+Centred RBF SVM,61,2.5,Orange,Apple,False
+Centred RBF SVM,78,2.5,Blackcurrant,Cranberry,False
+Centred RBF SVM,79,2.5,Blackcurrant,Cranberry,False
+Centred RBF SVM,80,2.5,Blackcurrant,Cranberry,False
+Centred RBF SVM,96,2.5,Apple,Apple,True
+Centred RBF SVM,97,2.5,Apple,Apple,True
+Centred RBF SVM,98,2.5,Apple,Apple,True
+Raw shrinkage LDA,20,2.5,Cranberry,Apple,False
+Raw shrinkage LDA,21,2.5,Cranberry,Apple,False
+Raw shrinkage LDA,22,2.5,Cranberry,Apple,False
+Raw shrinkage LDA,38,2.5,Pineapple,Apple,False
+Raw shrinkage LDA,39,2.5,Pineapple,Apple,False
+Raw shrinkage LDA,40,2.5,Pineapple,Apple,False
+Raw shrinkage LDA,59,2.5,Orange,Apple,False
+Raw shrinkage LDA,60,2.5,Orange,Apple,False
+Raw shrinkage LDA,61,2.5,Orange,Apple,False
+Raw shrinkage LDA,78,2.5,Blackcurrant,Cranberry,False
+Raw shrinkage LDA,79,2.5,Blackcurrant,Cranberry,False
+Raw shrinkage LDA,80,2.5,Blackcurrant,Cranberry,False
+Raw shrinkage LDA,96,2.5,Apple,Apple,True
+Raw shrinkage LDA,97,2.5,Apple,Apple,True
+Raw shrinkage LDA,98,2.5,Apple,Apple,True
+Hybrid shrinkage LDA,20,2.5,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,21,2.5,Cranberry,Orange,False
+Hybrid shrinkage LDA,22,2.5,Cranberry,Orange,False
+Hybrid shrinkage LDA,38,2.5,Pineapple,Pineapple,False
+Hybrid shrinkage LDA,39,2.5,Pineapple,Pineapple,False
+Hybrid shrinkage LDA,40,2.5,Pineapple,Pineapple,False
+Hybrid shrinkage LDA,59,2.5,Orange,Pineapple,False
+Hybrid shrinkage LDA,60,2.5,Orange,Pineapple,False
+Hybrid shrinkage LDA,61,2.5,Orange,Pineapple,False
+Hybrid shrinkage LDA,78,2.5,Blackcurrant,Cranberry,False
+Hybrid shrinkage LDA,79,2.5,Blackcurrant,Cranberry,False
+Hybrid shrinkage LDA,80,2.5,Blackcurrant,Cranberry,False
+Hybrid shrinkage LDA,96,2.5,Apple,Apple,True
+Hybrid shrinkage LDA,97,2.5,Apple,Apple,True
+Hybrid shrinkage LDA,98,2.5,Apple,Apple,True
+Hybrid linear SVM,20,2.5,Cranberry,Cranberry,False
+Hybrid linear SVM,21,2.5,Cranberry,Pineapple,False
+Hybrid linear SVM,22,2.5,Cranberry,Cranberry,False
+Hybrid linear SVM,38,2.5,Pineapple,Pineapple,False
+Hybrid linear SVM,39,2.5,Pineapple,Apple,False
+Hybrid linear SVM,40,2.5,Pineapple,Pineapple,False
+Hybrid linear SVM,59,2.5,Orange,Apple,False
+Hybrid linear SVM,60,2.5,Orange,Apple,False
+Hybrid linear SVM,61,2.5,Orange,Apple,False
+Hybrid linear SVM,78,2.5,Blackcurrant,Cranberry,False
+Hybrid linear SVM,79,2.5,Blackcurrant,Cranberry,False
+Hybrid linear SVM,80,2.5,Blackcurrant,Cranberry,False
+Hybrid linear SVM,96,2.5,Apple,Pineapple,True
+Hybrid linear SVM,97,2.5,Apple,Apple,True
+Hybrid linear SVM,98,2.5,Apple,Apple,True
+KNN shape k=1 (v1),17,5.0,Cranberry,Cranberry,False
+KNN shape k=1 (v1),18,5.0,Cranberry,Cranberry,False
+KNN shape k=1 (v1),19,5.0,Cranberry,Cranberry,False
+KNN shape k=1 (v1),35,5.0,Pineapple,Pineapple,False
+KNN shape k=1 (v1),36,5.0,Pineapple,Pineapple,False
+KNN shape k=1 (v1),37,5.0,Pineapple,Pineapple,False
+KNN shape k=1 (v1),56,5.0,Orange,Orange,False
+KNN shape k=1 (v1),57,5.0,Orange,Orange,False
+KNN shape k=1 (v1),58,5.0,Orange,Orange,False
+KNN shape k=1 (v1),74,5.0,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),76,5.0,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),77,5.0,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),93,5.0,Apple,Pineapple,False
+KNN shape k=1 (v1),94,5.0,Apple,Orange,False
+KNN shape k=1 (v1),95,5.0,Apple,Apple,False
+KNN shape k=3,17,5.0,Cranberry,Cranberry,False
+KNN shape k=3,18,5.0,Cranberry,Cranberry,False
+KNN shape k=3,19,5.0,Cranberry,Cranberry,False
+KNN shape k=3,35,5.0,Pineapple,Pineapple,False
+KNN shape k=3,36,5.0,Pineapple,Pineapple,False
+KNN shape k=3,37,5.0,Pineapple,Orange,False
+KNN shape k=3,56,5.0,Orange,Orange,False
+KNN shape k=3,57,5.0,Orange,Orange,False
+KNN shape k=3,58,5.0,Orange,Orange,False
+KNN shape k=3,74,5.0,Blackcurrant,Blackcurrant,False
+KNN shape k=3,76,5.0,Blackcurrant,Blackcurrant,False
+KNN shape k=3,77,5.0,Blackcurrant,Blackcurrant,False
+KNN shape k=3,93,5.0,Apple,Pineapple,False
+KNN shape k=3,94,5.0,Apple,Orange,False
+KNN shape k=3,95,5.0,Apple,Orange,False
+Raw linear SVM,17,5.0,Cranberry,Apple,False
+Raw linear SVM,18,5.0,Cranberry,Apple,False
+Raw linear SVM,19,5.0,Cranberry,Apple,False
+Raw linear SVM,35,5.0,Pineapple,Cranberry,False
+Raw linear SVM,36,5.0,Pineapple,Cranberry,False
+Raw linear SVM,37,5.0,Pineapple,Cranberry,False
+Raw linear SVM,56,5.0,Orange,Cranberry,False
+Raw linear SVM,57,5.0,Orange,Cranberry,False
+Raw linear SVM,58,5.0,Orange,Orange,False
+Raw linear SVM,74,5.0,Blackcurrant,Blackcurrant,False
+Raw linear SVM,76,5.0,Blackcurrant,Blackcurrant,False
+Raw linear SVM,77,5.0,Blackcurrant,Blackcurrant,False
+Raw linear SVM,93,5.0,Apple,Apple,False
+Raw linear SVM,94,5.0,Apple,Apple,False
+Raw linear SVM,95,5.0,Apple,Apple,False
+Centred linear SVM,17,5.0,Cranberry,Cranberry,False
+Centred linear SVM,18,5.0,Cranberry,Cranberry,False
+Centred linear SVM,19,5.0,Cranberry,Cranberry,False
+Centred linear SVM,35,5.0,Pineapple,Pineapple,False
+Centred linear SVM,36,5.0,Pineapple,Pineapple,False
+Centred linear SVM,37,5.0,Pineapple,Pineapple,False
+Centred linear SVM,56,5.0,Orange,Orange,False
+Centred linear SVM,57,5.0,Orange,Orange,False
+Centred linear SVM,58,5.0,Orange,Orange,False
+Centred linear SVM,74,5.0,Blackcurrant,Blackcurrant,False
+Centred linear SVM,76,5.0,Blackcurrant,Blackcurrant,False
+Centred linear SVM,77,5.0,Blackcurrant,Blackcurrant,False
+Centred linear SVM,93,5.0,Apple,Apple,False
+Centred linear SVM,94,5.0,Apple,Apple,False
+Centred linear SVM,95,5.0,Apple,Apple,False
+Centred RBF SVM,17,5.0,Cranberry,Apple,False
+Centred RBF SVM,18,5.0,Cranberry,Cranberry,False
+Centred RBF SVM,19,5.0,Cranberry,Cranberry,False
+Centred RBF SVM,35,5.0,Pineapple,Apple,False
+Centred RBF SVM,36,5.0,Pineapple,Apple,False
+Centred RBF SVM,37,5.0,Pineapple,Apple,False
+Centred RBF SVM,56,5.0,Orange,Orange,False
+Centred RBF SVM,57,5.0,Orange,Orange,False
+Centred RBF SVM,58,5.0,Orange,Orange,False
+Centred RBF SVM,74,5.0,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,76,5.0,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,77,5.0,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,93,5.0,Apple,Apple,False
+Centred RBF SVM,94,5.0,Apple,Apple,False
+Centred RBF SVM,95,5.0,Apple,Apple,False
+Raw shrinkage LDA,17,5.0,Cranberry,Cranberry,False
+Raw shrinkage LDA,18,5.0,Cranberry,Cranberry,False
+Raw shrinkage LDA,19,5.0,Cranberry,Cranberry,False
+Raw shrinkage LDA,35,5.0,Pineapple,Apple,False
+Raw shrinkage LDA,36,5.0,Pineapple,Apple,False
+Raw shrinkage LDA,37,5.0,Pineapple,Apple,False
+Raw shrinkage LDA,56,5.0,Orange,Orange,False
+Raw shrinkage LDA,57,5.0,Orange,Orange,False
+Raw shrinkage LDA,58,5.0,Orange,Orange,False
+Raw shrinkage LDA,74,5.0,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,76,5.0,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,77,5.0,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,93,5.0,Apple,Apple,False
+Raw shrinkage LDA,94,5.0,Apple,Apple,False
+Raw shrinkage LDA,95,5.0,Apple,Apple,False
+Hybrid shrinkage LDA,17,5.0,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,18,5.0,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,19,5.0,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,35,5.0,Pineapple,Orange,False
+Hybrid shrinkage LDA,36,5.0,Pineapple,Pineapple,False
+Hybrid shrinkage LDA,37,5.0,Pineapple,Orange,False
+Hybrid shrinkage LDA,56,5.0,Orange,Orange,False
+Hybrid shrinkage LDA,57,5.0,Orange,Orange,False
+Hybrid shrinkage LDA,58,5.0,Orange,Orange,False
+Hybrid shrinkage LDA,74,5.0,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,76,5.0,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,77,5.0,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,93,5.0,Apple,Pineapple,False
+Hybrid shrinkage LDA,94,5.0,Apple,Apple,False
+Hybrid shrinkage LDA,95,5.0,Apple,Apple,False
+Hybrid linear SVM,17,5.0,Cranberry,Cranberry,False
+Hybrid linear SVM,18,5.0,Cranberry,Cranberry,False
+Hybrid linear SVM,19,5.0,Cranberry,Cranberry,False
+Hybrid linear SVM,35,5.0,Pineapple,Orange,False
+Hybrid linear SVM,36,5.0,Pineapple,Orange,False
+Hybrid linear SVM,37,5.0,Pineapple,Orange,False
+Hybrid linear SVM,56,5.0,Orange,Orange,False
+Hybrid linear SVM,57,5.0,Orange,Orange,False
+Hybrid linear SVM,58,5.0,Orange,Orange,False
+Hybrid linear SVM,74,5.0,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,76,5.0,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,77,5.0,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,93,5.0,Apple,Orange,False
+Hybrid linear SVM,94,5.0,Apple,Apple,False
+Hybrid linear SVM,95,5.0,Apple,Apple,False
+KNN shape k=1 (v1),14,7.5,Cranberry,Cranberry,False
+KNN shape k=1 (v1),15,7.5,Cranberry,Cranberry,False
+KNN shape k=1 (v1),16,7.5,Cranberry,Cranberry,False
+KNN shape k=1 (v1),32,7.5,Pineapple,Orange,False
+KNN shape k=1 (v1),33,7.5,Pineapple,Pineapple,False
+KNN shape k=1 (v1),34,7.5,Pineapple,Pineapple,False
+KNN shape k=1 (v1),52,7.5,Orange,Orange,False
+KNN shape k=1 (v1),53,7.5,Orange,Orange,False
+KNN shape k=1 (v1),54,7.5,Orange,Orange,False
+KNN shape k=1 (v1),71,7.5,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),72,7.5,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),73,7.5,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),90,7.5,Apple,Apple,False
+KNN shape k=1 (v1),91,7.5,Apple,Apple,False
+KNN shape k=1 (v1),92,7.5,Apple,Apple,False
+KNN shape k=3,14,7.5,Cranberry,Cranberry,False
+KNN shape k=3,15,7.5,Cranberry,Cranberry,False
+KNN shape k=3,16,7.5,Cranberry,Cranberry,False
+KNN shape k=3,32,7.5,Pineapple,Orange,False
+KNN shape k=3,33,7.5,Pineapple,Pineapple,False
+KNN shape k=3,34,7.5,Pineapple,Pineapple,False
+KNN shape k=3,52,7.5,Orange,Orange,False
+KNN shape k=3,53,7.5,Orange,Orange,False
+KNN shape k=3,54,7.5,Orange,Orange,False
+KNN shape k=3,71,7.5,Blackcurrant,Blackcurrant,False
+KNN shape k=3,72,7.5,Blackcurrant,Blackcurrant,False
+KNN shape k=3,73,7.5,Blackcurrant,Blackcurrant,False
+KNN shape k=3,90,7.5,Apple,Orange,False
+KNN shape k=3,91,7.5,Apple,Orange,False
+KNN shape k=3,92,7.5,Apple,Orange,False
+Raw linear SVM,14,7.5,Cranberry,Cranberry,False
+Raw linear SVM,15,7.5,Cranberry,Cranberry,False
+Raw linear SVM,16,7.5,Cranberry,Cranberry,False
+Raw linear SVM,32,7.5,Pineapple,Orange,False
+Raw linear SVM,33,7.5,Pineapple,Orange,False
+Raw linear SVM,34,7.5,Pineapple,Orange,False
+Raw linear SVM,52,7.5,Orange,Orange,False
+Raw linear SVM,53,7.5,Orange,Orange,False
+Raw linear SVM,54,7.5,Orange,Orange,False
+Raw linear SVM,71,7.5,Blackcurrant,Blackcurrant,False
+Raw linear SVM,72,7.5,Blackcurrant,Blackcurrant,False
+Raw linear SVM,73,7.5,Blackcurrant,Blackcurrant,False
+Raw linear SVM,90,7.5,Apple,Apple,False
+Raw linear SVM,91,7.5,Apple,Apple,False
+Raw linear SVM,92,7.5,Apple,Apple,False
+Centred linear SVM,14,7.5,Cranberry,Cranberry,False
+Centred linear SVM,15,7.5,Cranberry,Cranberry,False
+Centred linear SVM,16,7.5,Cranberry,Cranberry,False
+Centred linear SVM,32,7.5,Pineapple,Pineapple,False
+Centred linear SVM,33,7.5,Pineapple,Pineapple,False
+Centred linear SVM,34,7.5,Pineapple,Pineapple,False
+Centred linear SVM,52,7.5,Orange,Orange,False
+Centred linear SVM,53,7.5,Orange,Orange,False
+Centred linear SVM,54,7.5,Orange,Orange,False
+Centred linear SVM,71,7.5,Blackcurrant,Blackcurrant,False
+Centred linear SVM,72,7.5,Blackcurrant,Blackcurrant,False
+Centred linear SVM,73,7.5,Blackcurrant,Blackcurrant,False
+Centred linear SVM,90,7.5,Apple,Apple,False
+Centred linear SVM,91,7.5,Apple,Apple,False
+Centred linear SVM,92,7.5,Apple,Apple,False
+Centred RBF SVM,14,7.5,Cranberry,Cranberry,False
+Centred RBF SVM,15,7.5,Cranberry,Cranberry,False
+Centred RBF SVM,16,7.5,Cranberry,Cranberry,False
+Centred RBF SVM,32,7.5,Pineapple,Apple,False
+Centred RBF SVM,33,7.5,Pineapple,Apple,False
+Centred RBF SVM,34,7.5,Pineapple,Apple,False
+Centred RBF SVM,52,7.5,Orange,Orange,False
+Centred RBF SVM,53,7.5,Orange,Orange,False
+Centred RBF SVM,54,7.5,Orange,Orange,False
+Centred RBF SVM,71,7.5,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,72,7.5,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,73,7.5,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,90,7.5,Apple,Apple,False
+Centred RBF SVM,91,7.5,Apple,Apple,False
+Centred RBF SVM,92,7.5,Apple,Apple,False
+Raw shrinkage LDA,14,7.5,Cranberry,Cranberry,False
+Raw shrinkage LDA,15,7.5,Cranberry,Cranberry,False
+Raw shrinkage LDA,16,7.5,Cranberry,Cranberry,False
+Raw shrinkage LDA,32,7.5,Pineapple,Orange,False
+Raw shrinkage LDA,33,7.5,Pineapple,Orange,False
+Raw shrinkage LDA,34,7.5,Pineapple,Orange,False
+Raw shrinkage LDA,52,7.5,Orange,Pineapple,False
+Raw shrinkage LDA,53,7.5,Orange,Pineapple,False
+Raw shrinkage LDA,54,7.5,Orange,Pineapple,False
+Raw shrinkage LDA,71,7.5,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,72,7.5,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,73,7.5,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,90,7.5,Apple,Apple,False
+Raw shrinkage LDA,91,7.5,Apple,Apple,False
+Raw shrinkage LDA,92,7.5,Apple,Apple,False
+Hybrid shrinkage LDA,14,7.5,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,15,7.5,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,16,7.5,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,32,7.5,Pineapple,Orange,False
+Hybrid shrinkage LDA,33,7.5,Pineapple,Pineapple,False
+Hybrid shrinkage LDA,34,7.5,Pineapple,Pineapple,False
+Hybrid shrinkage LDA,52,7.5,Orange,Orange,False
+Hybrid shrinkage LDA,53,7.5,Orange,Orange,False
+Hybrid shrinkage LDA,54,7.5,Orange,Orange,False
+Hybrid shrinkage LDA,71,7.5,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,72,7.5,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,73,7.5,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,90,7.5,Apple,Orange,False
+Hybrid shrinkage LDA,91,7.5,Apple,Orange,False
+Hybrid shrinkage LDA,92,7.5,Apple,Apple,False
+Hybrid linear SVM,14,7.5,Cranberry,Cranberry,False
+Hybrid linear SVM,15,7.5,Cranberry,Cranberry,False
+Hybrid linear SVM,16,7.5,Cranberry,Cranberry,False
+Hybrid linear SVM,32,7.5,Pineapple,Orange,False
+Hybrid linear SVM,33,7.5,Pineapple,Orange,False
+Hybrid linear SVM,34,7.5,Pineapple,Orange,False
+Hybrid linear SVM,52,7.5,Orange,Orange,False
+Hybrid linear SVM,53,7.5,Orange,Orange,False
+Hybrid linear SVM,54,7.5,Orange,Orange,False
+Hybrid linear SVM,71,7.5,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,72,7.5,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,73,7.5,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,90,7.5,Apple,Orange,False
+Hybrid linear SVM,91,7.5,Apple,Orange,False
+Hybrid linear SVM,92,7.5,Apple,Apple,False
+KNN shape k=1 (v1),10,10.0,Cranberry,Blackcurrant,False
+KNN shape k=1 (v1),12,10.0,Cranberry,Cranberry,False
+KNN shape k=1 (v1),13,10.0,Cranberry,Cranberry,False
+KNN shape k=1 (v1),29,10.0,Pineapple,Pineapple,False
+KNN shape k=1 (v1),30,10.0,Pineapple,Pineapple,False
+KNN shape k=1 (v1),31,10.0,Pineapple,Pineapple,False
+KNN shape k=1 (v1),49,10.0,Orange,Orange,False
+KNN shape k=1 (v1),50,10.0,Orange,Orange,False
+KNN shape k=1 (v1),51,10.0,Orange,Orange,False
+KNN shape k=1 (v1),68,10.0,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),69,10.0,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),70,10.0,Blackcurrant,Blackcurrant,False
+KNN shape k=1 (v1),87,10.0,Apple,Pineapple,False
+KNN shape k=1 (v1),88,10.0,Apple,Pineapple,False
+KNN shape k=1 (v1),89,10.0,Apple,Pineapple,False
+KNN shape k=3,10,10.0,Cranberry,Cranberry,False
+KNN shape k=3,12,10.0,Cranberry,Blackcurrant,False
+KNN shape k=3,13,10.0,Cranberry,Cranberry,False
+KNN shape k=3,29,10.0,Pineapple,Pineapple,False
+KNN shape k=3,30,10.0,Pineapple,Pineapple,False
+KNN shape k=3,31,10.0,Pineapple,Pineapple,False
+KNN shape k=3,49,10.0,Orange,Orange,False
+KNN shape k=3,50,10.0,Orange,Orange,False
+KNN shape k=3,51,10.0,Orange,Orange,False
+KNN shape k=3,68,10.0,Blackcurrant,Blackcurrant,False
+KNN shape k=3,69,10.0,Blackcurrant,Blackcurrant,False
+KNN shape k=3,70,10.0,Blackcurrant,Cranberry,False
+KNN shape k=3,87,10.0,Apple,Pineapple,False
+KNN shape k=3,88,10.0,Apple,Pineapple,False
+KNN shape k=3,89,10.0,Apple,Pineapple,False
+Raw linear SVM,10,10.0,Cranberry,Orange,False
+Raw linear SVM,12,10.0,Cranberry,Cranberry,False
+Raw linear SVM,13,10.0,Cranberry,Cranberry,False
+Raw linear SVM,29,10.0,Pineapple,Orange,False
+Raw linear SVM,30,10.0,Pineapple,Orange,False
+Raw linear SVM,31,10.0,Pineapple,Orange,False
+Raw linear SVM,49,10.0,Orange,Orange,False
+Raw linear SVM,50,10.0,Orange,Orange,False
+Raw linear SVM,51,10.0,Orange,Orange,False
+Raw linear SVM,68,10.0,Blackcurrant,Blackcurrant,False
+Raw linear SVM,69,10.0,Blackcurrant,Blackcurrant,False
+Raw linear SVM,70,10.0,Blackcurrant,Blackcurrant,False
+Raw linear SVM,87,10.0,Apple,Cranberry,False
+Raw linear SVM,88,10.0,Apple,Pineapple,False
+Raw linear SVM,89,10.0,Apple,Pineapple,False
+Centred linear SVM,10,10.0,Cranberry,Blackcurrant,False
+Centred linear SVM,12,10.0,Cranberry,Blackcurrant,False
+Centred linear SVM,13,10.0,Cranberry,Blackcurrant,False
+Centred linear SVM,29,10.0,Pineapple,Orange,False
+Centred linear SVM,30,10.0,Pineapple,Orange,False
+Centred linear SVM,31,10.0,Pineapple,Orange,False
+Centred linear SVM,49,10.0,Orange,Orange,False
+Centred linear SVM,50,10.0,Orange,Orange,False
+Centred linear SVM,51,10.0,Orange,Orange,False
+Centred linear SVM,68,10.0,Blackcurrant,Blackcurrant,False
+Centred linear SVM,69,10.0,Blackcurrant,Blackcurrant,False
+Centred linear SVM,70,10.0,Blackcurrant,Blackcurrant,False
+Centred linear SVM,87,10.0,Apple,Apple,False
+Centred linear SVM,88,10.0,Apple,Apple,False
+Centred linear SVM,89,10.0,Apple,Pineapple,False
+Centred RBF SVM,10,10.0,Cranberry,Cranberry,False
+Centred RBF SVM,12,10.0,Cranberry,Cranberry,False
+Centred RBF SVM,13,10.0,Cranberry,Cranberry,False
+Centred RBF SVM,29,10.0,Pineapple,Blackcurrant,False
+Centred RBF SVM,30,10.0,Pineapple,Blackcurrant,False
+Centred RBF SVM,31,10.0,Pineapple,Blackcurrant,False
+Centred RBF SVM,49,10.0,Orange,Orange,False
+Centred RBF SVM,50,10.0,Orange,Orange,False
+Centred RBF SVM,51,10.0,Orange,Orange,False
+Centred RBF SVM,68,10.0,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,69,10.0,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,70,10.0,Blackcurrant,Blackcurrant,False
+Centred RBF SVM,87,10.0,Apple,Apple,False
+Centred RBF SVM,88,10.0,Apple,Apple,False
+Centred RBF SVM,89,10.0,Apple,Apple,False
+Raw shrinkage LDA,10,10.0,Cranberry,Cranberry,False
+Raw shrinkage LDA,12,10.0,Cranberry,Cranberry,False
+Raw shrinkage LDA,13,10.0,Cranberry,Cranberry,False
+Raw shrinkage LDA,29,10.0,Pineapple,Orange,False
+Raw shrinkage LDA,30,10.0,Pineapple,Orange,False
+Raw shrinkage LDA,31,10.0,Pineapple,Orange,False
+Raw shrinkage LDA,49,10.0,Orange,Orange,False
+Raw shrinkage LDA,50,10.0,Orange,Orange,False
+Raw shrinkage LDA,51,10.0,Orange,Orange,False
+Raw shrinkage LDA,68,10.0,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,69,10.0,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,70,10.0,Blackcurrant,Blackcurrant,False
+Raw shrinkage LDA,87,10.0,Apple,Apple,False
+Raw shrinkage LDA,88,10.0,Apple,Pineapple,False
+Raw shrinkage LDA,89,10.0,Apple,Pineapple,False
+Hybrid shrinkage LDA,10,10.0,Cranberry,Cranberry,False
+Hybrid shrinkage LDA,12,10.0,Cranberry,Blackcurrant,False
+Hybrid shrinkage LDA,13,10.0,Cranberry,Blackcurrant,False
+Hybrid shrinkage LDA,29,10.0,Pineapple,Orange,False
+Hybrid shrinkage LDA,30,10.0,Pineapple,Orange,False
+Hybrid shrinkage LDA,31,10.0,Pineapple,Orange,False
+Hybrid shrinkage LDA,49,10.0,Orange,Orange,False
+Hybrid shrinkage LDA,50,10.0,Orange,Orange,False
+Hybrid shrinkage LDA,51,10.0,Orange,Orange,False
+Hybrid shrinkage LDA,68,10.0,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,69,10.0,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,70,10.0,Blackcurrant,Blackcurrant,False
+Hybrid shrinkage LDA,87,10.0,Apple,Pineapple,False
+Hybrid shrinkage LDA,88,10.0,Apple,Pineapple,False
+Hybrid shrinkage LDA,89,10.0,Apple,Pineapple,False
+Hybrid linear SVM,10,10.0,Cranberry,Blackcurrant,False
+Hybrid linear SVM,12,10.0,Cranberry,Cranberry,False
+Hybrid linear SVM,13,10.0,Cranberry,Cranberry,False
+Hybrid linear SVM,29,10.0,Pineapple,Orange,False
+Hybrid linear SVM,30,10.0,Pineapple,Orange,False
+Hybrid linear SVM,31,10.0,Pineapple,Orange,False
+Hybrid linear SVM,49,10.0,Orange,Orange,False
+Hybrid linear SVM,50,10.0,Orange,Orange,False
+Hybrid linear SVM,51,10.0,Orange,Orange,False
+Hybrid linear SVM,68,10.0,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,69,10.0,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,70,10.0,Blackcurrant,Blackcurrant,False
+Hybrid linear SVM,87,10.0,Apple,Pineapple,False
+Hybrid linear SVM,88,10.0,Apple,Pineapple,False
+Hybrid linear SVM,89,10.0,Apple,Pineapple,False

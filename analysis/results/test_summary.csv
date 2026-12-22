@@ -1,0 +1,5 @@
+model,group,blocks,accepted,correct_blocks,correct_samples_of_5,MAE_accepted_pp,RMSE_accepted_pp,outside_range
+Exploratory candidate,Higher,15,12,12,4,49.28511681514433,57.73673001108635,9
+Exploratory candidate,Lower,15,14,7,2,2.585630035082743,3.17732384859739,4
+Frozen v1,Higher,15,12,12,4,47.910910794641985,55.22562301453483,12
+Frozen v1,Lower,15,14,7,2,2.677311701490088,3.212036084902243,5

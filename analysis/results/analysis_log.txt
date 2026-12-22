@@ -1,0 +1,44 @@
+Matplotlib is building the font cache; this may take a moment.
+Classifier CV:
+                model  accuracy_before_rejection  macro_F1  accuracy_with_rejection  apple_correct_of_12
+  KNN shape k=1 (v1)                   0.750000  0.746200                 0.716667                    6
+       KNN shape k=3                   0.666667  0.616863                 0.650000                    1
+  Centred linear SVM                   0.683333  0.678102                 0.633333                   11
+     Centred RBF SVM                   0.633333  0.580559                 0.583333                   12
+Hybrid shrinkage LDA                   0.633333  0.641115                 0.583333                    6
+   Hybrid linear SVM                   0.583333  0.570071                 0.550000                    5
+   Raw shrinkage LDA                   0.566667  0.539076                 0.516667                   10
+      Raw linear SVM                   0.500000  0.465135                 0.450000                    9
+
+Regression CV:
+                               MAE      RMSE
+method                                     
+Multichannel ridge       1.855928  2.817635
+A450 inverse linear      2.240174  4.300038
+Mean absorbance inverse  2.412475  4.562555
+A450 through origin      3.148739  7.150362
+
+Selected candidate: KNN shape k=1 (v1) / Multichannel ridge
+
+Test summaries (candidate diagnostic only):
+                 model  group  blocks  accepted  correct_blocks  correct_samples_of_5  MAE_accepted_pp  RMSE_accepted_pp  outside_range
+Exploratory candidate Higher      15        12              12                     4        49.285117         57.736730              9
+Exploratory candidate  Lower      15        14               7                     2         2.585630          3.177324              4
+            Frozen v1 Higher      15        12              12                     4        47.910911         55.225623             12
+            Frozen v1  Lower      15        14               7                     2         2.677312          3.212036              5
+
+Calibration fits:
+            0         1        2         3        4
+       Apple       DIY 0.020101 -0.062829 0.712714
+       Apple Reference 0.004766 -0.009951 0.925738
+Blackcurrant       DIY 0.064829  0.107608 0.972809
+Blackcurrant Reference 0.094052 -0.030438 0.995689
+   Cranberry       DIY 0.025209  0.012675 0.969588
+   Cranberry Reference 0.026432 -0.018765 0.999747
+      Orange       DIY 0.082822 -0.081020 0.984624
+      Orange Reference 0.169365 -0.206240 0.979184
+   Pineapple       DIY 0.114823 -0.308049 0.841569
+   Pineapple Reference 0.243851 -0.636490 0.868439
+
+PCA variance: [0.96973261 0.0296501 ]
+Reference scans: 93 DIY unique blocks: 102

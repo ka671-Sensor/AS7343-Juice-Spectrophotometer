@@ -1,0 +1,9 @@
+Sheet,Part,CAD source,Width_mm,Depth_mm,Height_mm,Measurement type
+01,Outer enclosure,outer/body.stl,142.0,112.0,84.5,CAD/STL nominal
+02,Optical chamber V8,optical/Box_body_V8.stl,50.0,80.0,78.5,CAD/STL nominal
+03,Cuvette/sensor holder V5,optical/Cuvette_Holder_V5.stl,30.0,25.4,56.0,CAD/STL nominal
+04,Replacement OLED panel,outer/Display_panel_replacement_OLED.stl,76.8,50.0,18.8544,CAD/STL nominal
+05,Optical compartment lid,outer/chamber_lid.stl,64.8,112.0,3.0,CAD/STL nominal
+06,Electronics compartment lid,outer/electronics_lid.stl,76.8,61.8,3.0,CAD/STL nominal
+07,Cuvette access insert,outer/cuvette_insert.stl,38.0,38.0,5.2,CAD/STL nominal
+08,Cuvette cap,outer/cuvette_cap.stl,43.3,43.3,28.0,CAD/STL nominal
